@@ -2,15 +2,16 @@
 
 You need email at hotmail.com or ... or account at Microsoft
 
-Example: **wizio[@]hotmail.com**
+Example: **wizio(@)hotmail.com**
 
 goto **Azure Portal** -> Azure Active Directory -> Users -> **New user**
 
 Enter:
 
-Name: Your Name ( does not matter )
+* Name: Your Name ( does not matter )
+* User name: azure(@)**wiziohotmail**.onMicrosoft.com 
 
-User name: azure[@]wiziohotmail.onMicrosoft.com ( azure@ as your preferences, **wiziohotmail** as your email )
+( azure@ as your preferences, **wiziohotmail** as your email )
 
 Create User
 
