@@ -21,7 +21,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 ## Azure Sphere Device Communication Service (manually)
 **( _If you have installed SDK skip this_ )**
 
-Tested on Windows 10
+**Tested on Windows 10**
 
 Install [TAP-Windows Adapter V9](https://openvpn.net/community-downloads/)
 
@@ -33,7 +33,11 @@ Open [Windows - Control Panel\Network and Internet\Network Connections](https://
 * TCP/IPv4 Properties - use static IP: **192.168.35.1** Mask: 255.255.255.0
 * Test: ping 192.168.35.1
 
-[Download](https://github.com/Wiz-IO/LIB/raw/master/azure/AzureSphereDeviceCommunicationService.zip) **Azure Sphere Device Communication Service** (it is folder from SDK) and unpack anywhere, Open folder, INSTALL.BAT **Run as Administrator**, goto Windows Services and run this service...
+[Download](https://github.com/Wiz-IO/LIB/raw/master/azure/AzureSphereDeviceCommunicationService.zip) 
+* **Azure Sphere Device Communication Service** ( it is folder from SDK ) 
+* And unpack anywhere
+* Open folder, INSTALL.BAT **Run as Administrator**
+* Go to Windows Services and run this service (mode auto)
 
 [How is is work](https://image.slidesharecdn.com/iotsaturdaypn2019azuresphere-190619081121/95/azure-sphere-23-638.jpg?cb=1560931975)
 
