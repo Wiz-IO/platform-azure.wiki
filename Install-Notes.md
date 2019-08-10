@@ -19,4 +19,12 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 That is all... 
 
 ## Azure Shpere Device Communication Service (manually)
-If you have installed SDK skip this
+_If you have installed SDK skip this_
+
+Install [TAP-Windows Adapter V9](https://openvpn.net/community-downloads/)
+
+Open Windows - Control Panel\Network and Internet\Network Connections\Change Adapter settings
+
+Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
+
+
