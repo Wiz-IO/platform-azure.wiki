@@ -17,7 +17,6 @@ Create User
 
 Select this user -> Directory role -> ADD -> **Global administrator**
 
-That is all... 
 
 ## Azure Sphere Device Communication Service (manually)
 **( _If you have installed SDK skip this_ )**
