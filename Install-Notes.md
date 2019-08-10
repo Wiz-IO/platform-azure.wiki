@@ -35,4 +35,4 @@ Download **Azure Sphere Device Communication Service** (it is folder from SDK) a
 
 [How is is work](https://image.slidesharecdn.com/iotsaturdaypn2019azuresphere-190619081121/95/azure-sphere-23-638.jpg?cb=1560931975)
 
-Test: azsphere dev show-attached
+Test: **azsphere dev show-attached**
