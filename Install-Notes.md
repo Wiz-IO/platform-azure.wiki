@@ -19,7 +19,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 That is all... 
 
 ## Azure Sphere Device Communication Service (manually)
-_If you have installed SDK skip this_
+**( _If you have installed SDK skip this_ )**
 
 Install [TAP-Windows Adapter V9](https://openvpn.net/community-downloads/)
 
