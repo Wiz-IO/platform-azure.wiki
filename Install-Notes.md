@@ -25,6 +25,12 @@ Install [TAP-Windows Adapter V9](https://openvpn.net/community-downloads/)
 
 Open Windows - Control Panel\Network and Internet\Network Connections\Change Adapter settings
 
-Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
+* Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
+* Adapter Properties - Configure - set **Media always on**
+* Adapter Properties - uncheck all without TCP/IPv4
+* TCP/IPv4 Properties - use static IP: **192.168.35.1** Mask: 255.255.255.0
+* Test: ping 192.168.35.1
 
+Download **Azure Shpere Device Communication Service** (it is folder from SDK) and unpack anywhere, Open folder, INSTALL.BAT **Run as Administrator**, goto Windows Services and run this service...
 
+Test: azsphere dev show-attached
