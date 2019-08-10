@@ -1,4 +1,4 @@
-## Azure AD Accaunt
+## Accaunt - Azure Active Directory ( AAD )
 
 You need email at hotmail.com or ... or account at Microsoft
 
