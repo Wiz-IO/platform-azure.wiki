@@ -23,7 +23,7 @@ _If you have installed SDK skip this_
 
 Install [TAP-Windows Adapter V9](https://openvpn.net/community-downloads/)
 
-Open Windows - Control Panel\Network and Internet\Network Connections\Change Adapter settings
+Open [Windows - Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
 
 * Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
 * Adapter Properties - Configure - set **Media always on**
