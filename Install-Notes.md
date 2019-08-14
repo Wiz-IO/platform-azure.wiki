@@ -39,6 +39,8 @@ Open [Windows - Control Panel\Network and Internet\Network Connections](https://
 * Open folder, INSTALL.BAT **Run as Administrator**
 * Go to Windows Services and run this service (mode auto)
 
+**Sometime Windows Defender(?) remove Service !?!**
+
 [How is is work](https://image.slidesharecdn.com/iotsaturdaypn2019azuresphere-190619081121/95/azure-sphere-23-638.jpg?cb=1560931975)
 
 Test: **azsphere dev show-attached**
