@@ -20,7 +20,7 @@ _Significant portions of the following C standard library features are excluded:
 
 So, what we know - Azure Sphere is built in large part by Open Source tools and libraries:
 * GCC ( arm-poky-linux-musleabi )
-* [Linux Kernel 4.x](https://3rdpartysource.microsoft.com/)
+* [Linux version 4.9.182-mt3620-azure-sphere](https://3rdpartysource.microsoft.com/)
 * [musl libc](https://www.musl-libc.org/)
 * [libcurl](https://curl.haxx.se/libcurl/c/libcurl.html)
 * [wolfSSL](https://www.wolfssl.com/)
