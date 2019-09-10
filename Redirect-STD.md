@@ -1,4 +1,4 @@
-Log_Debug() is fprintf(**stderr**, ... )
+Log_Debug() is **fprintf(stderr**, ... )
 
 
 ```
