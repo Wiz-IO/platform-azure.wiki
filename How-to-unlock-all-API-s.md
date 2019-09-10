@@ -26,6 +26,7 @@ So, what we know - Azure Sphere is built in large part by Open Source tools and 
 * [wolfSSL](https://www.wolfssl.com/)
 * [Azure IoT C SDKs and Libraries](https://github.com/Azure/azure-iot-sdk-c)
 
-What is missing - configurations and header files - explore **github** with upper links and follow the logic
+# What is missing 
+configurations and header files - explore **github** with upper links and follow the logic
 
  
