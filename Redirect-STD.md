@@ -5,11 +5,9 @@ Log_Debug() is fprintf(stderr)
 /* Georgi Angelov 2019 */
 #include <Arduino.h>
 
-void STD_TO_UART(int fd, void *file)
-{
-  if (fd > 2)
-  {
-    int *p = (int *)((char *)file + 60); // FILE->fd
+void STD_TO_UART(int fd, void *file) {
+  if (fd > 2) {
+    int *p = (int *)((char *)file + 60); // offset to FILE->fd
     //Serial.printf("[STD] OLD FD: %d\n", *p);
     *p = fd;
     //Serial.printf("[STD] NEW FD: %d\n", fd);
@@ -30,7 +28,7 @@ void setup() {
   STD_TO_UART(fd, stderr);  // 2 for Log_Debug()
 
   /* TEST */
-  printf("[TEST] printf() %d\n", 42);
+  printf("[TEST] printf() %d\n", 42); 
   fprintf(stdout, "[TEST] fprinf()\n");
   puts("[TEST] puts");
   Log_Debug("[TEST] Log_Debug() %f", 22.0 / 7);
