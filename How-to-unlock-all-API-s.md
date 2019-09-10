@@ -6,7 +6,45 @@ Can work with Visual Studio SDK and with this project ( VSCode + PlatformIO )
 
 Tested with last sysroot 19.05
 
-Demo ( used wolfSSL ) MQTT to [Amazon](https://www.youtube.com/watch?v=ucOvjfXg0-o), [Google](https://www.youtube.com/watch?v=HCDTlCzEmw0) 
+**DEMO** ( used wolfSSL ) MQTT to [Amazon](https://www.youtube.com/watch?v=ucOvjfXg0-o), [Google](https://www.youtube.com/watch?v=HCDTlCzEmw0) 
+
+```
+./proc/meminfo
+MemTotal:           3532 kB
+MemFree:             992 kB
+MemAvailable:       1152 kB
+Buffers:               0 kB
+Cached:              124 kB
+SwapCached:            0 kB
+Active:              636 kB
+Inactive:             76 kB
+Active(anon):        588 kB
+Inactive(anon):        0 kB
+Active(file):         48 kB
+Inactive(file):       76 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:           600 kB
+Mapped:                0 kB
+Shmem:                 0 kB
+Slab:               1224 kB
+SReclaimable:        148 kB
+SUnreclaim:         1076 kB
+KernelStack:         136 kB
+PageTables:           60 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:        1764 kB
+Committed_AS:       1752 kB
+VmallocTotal:    1032192 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+```
 
 [BaseAPI information](https://docs.microsoft.com/en-us/azure-sphere/app-development/baseapis)
 
