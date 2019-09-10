@@ -1,6 +1,12 @@
 At the beginning - Тhere is nowhere a license how to use the Azure Sphere, only recommendations.
 
-and **This is not hack** ... ( maybe little )
+and **This is not hack** ... ( maybe little ) 
+
+Can work with Visual Studio SDK and with this project ( VSCode + PlatformIO )
+
+Tested with last sysroot 19.05
+
+Demo ( used wolfSSL ) MQTT to [Amazon](https://www.youtube.com/watch?v=ucOvjfXg0-o), [Google](https://www.youtube.com/watch?v=HCDTlCzEmw0) 
 
 [BaseAPI information](https://docs.microsoft.com/en-us/azure-sphere/app-development/baseapis)
 
@@ -19,3 +25,7 @@ So, what we know - Azure Sphere is built in large part by Open Source tools and 
 * [libcurl](https://curl.haxx.se/libcurl/c/libcurl.html)
 * [wolfSSL](https://www.wolfssl.com/)
 * [Azure IoT C SDKs and Libraries](https://github.com/Azure/azure-iot-sdk-c)
+
+Missing - configurations and header files - explore github with upper links...
+
+ 
