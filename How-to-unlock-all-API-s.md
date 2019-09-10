@@ -27,9 +27,9 @@ So, what we know - Azure Sphere is built in large part by Open Source tools and 
 * [Azure IoT C SDKs and Libraries](https://github.com/Azure/azure-iot-sdk-c)
 
 # What is missing 
-configurations and header files - explore **github** with upper links and follow the logic
+Configurations and header files - explore **github** with upper links and follow the logic
 
-Example
+Example:
 ```c
 struct dirent
 {
@@ -40,4 +40,5 @@ struct dirent
     unsigned char type;
 };
 ```
- 
+ # Let`s begin
+(comming soon)
