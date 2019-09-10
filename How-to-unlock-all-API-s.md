@@ -4,7 +4,7 @@ and **This is not hack** ... ( maybe little )
 
 [BaseAPI information](https://docs.microsoft.com/en-us/azure-sphere/app-development/baseapis)
 
-Significant portions of the following C standard library features are excluded:
+_Significant portions of the following C standard library features are excluded:_
 * file system paths (why not)
 * terminal support (not need, for the most part FS is read only)
 * ioctl and fcntl functions (need)
