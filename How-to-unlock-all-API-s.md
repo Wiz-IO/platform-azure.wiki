@@ -29,4 +29,15 @@ So, what we know - Azure Sphere is built in large part by Open Source tools and 
 # What is missing 
 configurations and header files - explore **github** with upper links and follow the logic
 
+Example
+```c
+struct dirent
+{
+	unsigned int ino;
+	unsigned int off;
+	unsigned short len;	
+	char name[256];     
+    unsigned char type;
+};
+```
  
