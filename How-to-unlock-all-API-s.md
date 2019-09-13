@@ -82,6 +82,7 @@ struct dirent
  # Let`s begin
 
 **Part 1**
+
 Basically, the user application is a dynamic object that only needs the name of the function from static library
 and sysroot/2+Beta1905/usr/lib/libs.so **is a fake stub to the real static library** ../lib/ld-musl-armhf.so.1 
 
@@ -100,7 +101,7 @@ You can test:
 ```c
 int open(const char *, int, ...); // define missing function
 
-int fd = open("/etc/version", 0);
+int fd = open("/etc/version", 0); // don not write, FS is read only
 read(fd, buf, sizeof(buf))
 LogDebug("%.*s", sizeof(buf), buf);
 close(fd);
@@ -108,6 +109,7 @@ close(fd);
 Work? 
 
 **Part 2**
+
 There is /usr/lib/libXXXXX fake and missing libraries
 
 So, you need to download from Azure Sphere all static libraries as libwolf(SSL), libapplibs.so, libazureiot.so ... and put to /usr/lib/
@@ -116,4 +118,4 @@ I leave it to you ...  be smart and
 
 **Happy IoT-thing** 
 
-PS: do not search **shadow** file :) 
+PS: do not search the **shadow** file :) 
