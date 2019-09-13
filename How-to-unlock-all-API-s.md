@@ -101,12 +101,13 @@ You can test:
 ```c
 int open(const char *, int, ...); // define missing function
 
-int fd = open("/etc/version", 0); // don not write, FS is read only
+char buf[1024];
+int fd = open("/proc/meminfo", 0); // don not write, FS is read only
 read(fd, buf, sizeof(buf))
 LogDebug("%.*s", sizeof(buf), buf);
 close(fd);
 ```
-Work? 
+Work ? :1st_place_medal: 
 
 **Part 2**
 
