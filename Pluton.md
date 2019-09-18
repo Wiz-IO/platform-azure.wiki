@@ -2,6 +2,8 @@
 Reference: [Azure Sphere_19.05_Linux Kernel](https://3rdpartysource.microsoft.com/)
 
 **Pluton ioctl()**
+
+open("/dev/pluton", 0x80000);
 ```
 PLUTON_GET_SECURITY_STATE               [0x01]  ioctl(0xC0847001) Manufacturing_GetDeviceId()
 PLUTON_GENERATE_CLIENT_AUTH_KEY         [0x06]  ioctl(0xC0047006)
