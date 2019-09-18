@@ -3,7 +3,7 @@ Reference: [Azure Sphere_19.05_Linux Kernel](https://3rdpartysource.microsoft.co
 
 **Pluton ioctl()**
 ```
-PLUTON_GET_SECURITY_STATE               [0x01]  ioctl(0xC0847001)
+PLUTON_GET_SECURITY_STATE               [0x01]  ioctl(0xC0847001) Manufacturing_GetDeviceId()
 PLUTON_GENERATE_CLIENT_AUTH_KEY         [0x06]  ioctl(0xC0047006)
 PLUTON_COMMIT_CLIENT_AUTH_KEY           [0x07]  ioctl(0xC0047007)
 PLUTON_GET_TENANT_PUBLIC_KEY            [0x08]  ioctl(0xC0407008)
