@@ -16,5 +16,23 @@ monitor_speed = 115200
 
 **Delete Application**
 ```ini
-board_build.delete = all ; = 0 current
+board_build.delete = all ; =0 current or empty key
+```
+
+**Copy Files**
+copy list of files from project SRC folder to image-package, as certificates, settings, etc
+
+path is /mnt/APP-GUID/filename ... Storage_GetAbsolutePathInImagePackage()
+```ini
+board_build.copy =  filename.1 filename.2 
+```
+
+**Use SDK**
+```ini
+board_build.use_sdk = 0 ; =0 use from PIO, empty key - use installed Microsoft
+```
+
+**Experimental Mode**
+```ini
+board_build.ex_mode = enabled ; empty key disabled
 ```
