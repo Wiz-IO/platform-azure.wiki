@@ -10,8 +10,8 @@ framework = arduino
 
 **Serial Monitor**
 ```ini
-monitor_port = COM6
-monitor_speed = 115200
+monitor_port = COM6     ; select port
+monitor_speed = 115200  ; select speed
 ```
 
 **Delete Application**
@@ -30,7 +30,7 @@ board_build.copy =  filename.1 filename.2
 
 **Use SDK**
 ```ini
-board_build.use_sdk = 0 ; =0 use from PIO, empty key - use installed Microsoft
+board_build.use_sdk = 0 ; =0 use from PIO, empty key: use installed Microsoft SDK
 ```
 
 # Experimental Mode
@@ -38,5 +38,5 @@ board_build.use_sdk = 0 ; =0 use from PIO, empty key - use installed Microsoft
 Enable unsupported API functions: libc, wolfssl
 
 ```ini
-board_build.ex_mode = enabled ; empty key disabled
+board_build.ex_mode = enabled ; empty key: disabled
 ```
