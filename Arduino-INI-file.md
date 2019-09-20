@@ -8,7 +8,7 @@ board = avnet_aesms_mt3620
 framework = arduino
 ```
 
-**Monitor**
+**Serial Monitor**
 ```ini
 monitor_port = COM6
 monitor_speed = 115200
