@@ -1,0 +1,9 @@
+#Description
+
+**Default**
+```ini
+[env:avnet_aesms_mt3620]
+platform = azure
+board = avnet_aesms_mt3620
+framework = arduino
+```
