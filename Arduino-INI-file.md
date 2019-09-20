@@ -20,9 +20,10 @@ board_build.delete = all ; =0 current or empty key
 ```
 
 **Copy Files**
+
 copy list of files from project SRC folder to image-package, as certificates, settings, etc
 
-path is /mnt/APP-GUID/filename ... Storage_GetAbsolutePathInImagePackage()
+path is /mnt/APP-GUID/filename or get path with **Storage_GetAbsolutePathInImagePackage()**
 ```ini
 board_build.copy =  filename.1 filename.2 
 ```
