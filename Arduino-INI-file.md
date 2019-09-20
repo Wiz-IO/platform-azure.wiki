@@ -34,6 +34,9 @@ board_build.use_sdk = 0 ; =0 use from PIO, empty key - use installed Microsoft
 ```
 
 **Experimental Mode**
+
+Enable unsupported API functions: libc, wolfssl
+
 ```ini
 board_build.ex_mode = enabled ; empty key disabled
 ```
