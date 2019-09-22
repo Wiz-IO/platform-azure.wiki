@@ -2,7 +2,7 @@
 * [Linux version 4.9.182-mt3620-azure-sphere](https://3rdpartysource.microsoft.com/)
 * gcc version 8.2.0
 * 1 Mon Jul 15 09:36:54 UTC 2019
-* "sudo" - [Hardware Pluton Subsytem](https://github.com/Wiz-IO/platform-azure/wiki/Pluton)
+* sudo - [Hardware Pluton Subsytem](https://github.com/Wiz-IO/platform-azure/wiki/Pluton)
 * libc - [musl](https://www.musl-libc.org/)
 * ssl - [wolf](https://www.wolfssl.com/)
 
