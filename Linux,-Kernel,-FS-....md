@@ -1,6 +1,31 @@
 # Linux
+* Linux version 4.9.182-mt3620-azure-sphere
+* gcc version 8.2.0
+* 1 Mon Jul 15 09:36:54 UTC 2019
+
+```
+/proc/cpuinfo
+processor.: 0
+model name.: ARMv7 Processor rev 3 (v7l)
+BogoMIPS.: 52.00
+Features.: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm 
+CPU implementer.: 0x41
+CPU architecture: 7
+CPU variant.: 0x0
+CPU part.: 0xc07
+...
+```
 
 # File System
+* rootfs
+* ramfs
+* tmpfs
+* devtmpfs
+* sockfs
+* pipefs
+* asxipfs
+* littlefs
+*
 
 # User
 
