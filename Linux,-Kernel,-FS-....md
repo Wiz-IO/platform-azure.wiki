@@ -54,3 +54,13 @@ STORADE FOLDER: /mnt/config/GUID/ (read-write)
 * /mnt/config/GUID/default ( MutableStorage filename )
 
 _GUID = ComponentId from pp_manifest.json_
+
+# Certificates
+*BaltimoreCyberTrustRoot.pem
+* GeoTrust_Global_CA.pem
+* GeoTrust_Primary_CA.pem
+* GlobalSign_Root_CA.pem
+* GoDaddy_Class2_Certification_Authority.pem
+* Thawte_Primary_Root_CA.pem
+* VeriSign_Class3_Public_Primary_Certification_Authority_G5.
+
