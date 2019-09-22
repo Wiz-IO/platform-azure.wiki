@@ -1,5 +1,5 @@
 # Linux
-* Linux version 4.9.182-mt3620-azure-sphere
+* [Linux version 4.9.182-mt3620-azure-sphere](https://3rdpartysource.microsoft.com/)
 * gcc version 8.2.0
 * 1 Mon Jul 15 09:36:54 UTC 2019
 
@@ -16,6 +16,20 @@ CPU part.: 0xc07
 ...
 ```
 
+```
+/proc/meminfo
+MemTotal:           3532 kB
+MemFree:             692 kB
+MemAvailable:       1092 kB
+Buffers:               0 kB
+Cached:              116 kB
+SwapCached:            0 kB
+Active:              656 kB
+Inactive:             68 kB
+Active(anon):        608 kB
+...
+```
+
 # File System
 * rootfs
 * ramfs
@@ -25,7 +39,7 @@ CPU part.: 0xc07
 * pipefs
 * asxipfs
 * littlefs
-*
+* ...
 
 # User
 
