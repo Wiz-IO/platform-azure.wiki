@@ -8,7 +8,8 @@
 processor.: 0
 model name.: ARMv7 Processor rev 3 (v7l)
 BogoMIPS.: 52.00
-Features.: half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm 
+Features.: half thumb fastmult vfp edsp thumbee neon vfpv3 
+           tls vfpv4 idiva idivt vfpd32 lpae evtstrm 
 CPU implementer.: 0x41
 CPU architecture: 7
 CPU variant.: 0x0
