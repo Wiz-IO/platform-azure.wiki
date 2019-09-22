@@ -56,7 +56,7 @@ APPLICATION FOLDER: /mnt/apps/GUID/ ( read only )
 STORADE FOLDER: /mnt/config/GUID/ ( read-write, size = "MutableStorage": { "SizeKB": N } )
 * /mnt/config/GUID/default ( MutableStorage filename )
 
-_GUID = ComponentId from pp_manifest.json_
+_GUID = ComponentId from app_manifest.json_
 
 # Certificates
 * BaltimoreCyberTrustRoot.pem
