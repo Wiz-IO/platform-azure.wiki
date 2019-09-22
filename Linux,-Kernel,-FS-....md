@@ -56,7 +56,7 @@ STORADE FOLDER: /mnt/config/GUID/ (read-write)
 _GUID = ComponentId from pp_manifest.json_
 
 # Certificates
-*BaltimoreCyberTrustRoot.pem
+* BaltimoreCyberTrustRoot.pem
 * GeoTrust_Global_CA.pem
 * GeoTrust_Primary_CA.pem
 * GlobalSign_Root_CA.pem
