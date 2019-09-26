@@ -8,7 +8,7 @@ board = avnet_aesms_mt3620
 framework = arduino
 ```
 
-**Serial Monitor**
+**Serial Monitor (PIO)**
 ```ini
 monitor_port = COM6     ; select port
 monitor_speed = 115200  ; select speed
