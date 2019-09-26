@@ -36,7 +36,7 @@ board_build.use_sdk = 0 ; =0 use from PIO, empty key: use installed Microsoft SD
 **Other**
 ```ini
 build_unflags = -O0
-build_flags = -Os -lpy
+build_flags = -Os -luser_so
 ```
 
 # Experimental Mode
