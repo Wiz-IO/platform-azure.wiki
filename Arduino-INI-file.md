@@ -16,7 +16,7 @@ monitor_speed = 115200  ; select speed
 
 **Delete Application**
 ```ini
-board_build.delete = current ; default 'all' applications
+board_build.delete = current ; empty key 'all' applications
 ```
 
 **Copy Files**
@@ -44,5 +44,5 @@ build_flags = -Os -luser_so
 Enable unsupported API functions: libc, wolfssl
 
 ```ini
-board_build.ex_mode = enabled ; empty key: disabled
+board_build.ex_mode = enabled ; empty key disabled
 ```
