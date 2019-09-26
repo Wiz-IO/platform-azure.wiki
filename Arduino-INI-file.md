@@ -16,7 +16,7 @@ monitor_speed = 115200  ; select speed
 
 **Delete Application**
 ```ini
-board_build.delete = all ; =0 current or empty key
+board_build.delete = current ; default 'all' applications
 ```
 
 **Copy Files**
@@ -31,6 +31,12 @@ board_build.copy =  filename.1 filename.2
 **Use SDK**
 ```ini
 board_build.use_sdk = 0 ; =0 use from PIO, empty key: use installed Microsoft SDK
+```
+
+**Other**
+```ini
+build_unflags = -O0
+build_flags = -Os -lpy
 ```
 
 # Experimental Mode
