@@ -44,5 +44,5 @@ build_flags = -Os -luser_so
 Enable unsupported API functions: libc, wolfssl
 
 ```ini
-board_build.ex_mode = enabled ; empty key disabled
+board_build.ex_mode = enable ; empty key disabled
 ```
