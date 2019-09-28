@@ -43,8 +43,8 @@ build_flags = -Os -luser_so
 
 Enable unsupported API functions: libc, wolfssl
 
-[src](https://github.com/Wiz-IO/framework-azure/tree/master/Sysroots/2%2BBeta1905/ex)
+[headers and libraries](https://github.com/Wiz-IO/framework-azure/tree/master/Sysroots/2%2BBeta1905/ex)
 
 ```ini
-board_build.ex_mode = enable ; empty key disabled
+board_build.ex_mode = enable ; empty key - disabled by default
 ```
