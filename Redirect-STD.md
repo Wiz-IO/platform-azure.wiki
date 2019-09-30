@@ -6,7 +6,7 @@ Log_Debug() is **fprintf(stderr**, ... )
 #include <Arduino.h>
 
 void STD_TO_UART(int fd, void *file) {
-  if (fd > 2) {
+  if (fd > -1) {
     int *p = (int *)((char *)file + 60); // offset to FILE->fd
     //Serial.printf("[STD] OLD FD: %d\n", *p);
     *p = fd;
