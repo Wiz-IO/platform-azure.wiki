@@ -1,7 +1,7 @@
 Log_Debug() is **fprintf(stderr**, ... )
 
 
-```
+```c
 /* Georgi Angelov 2019 */
 #include <Arduino.h>
 
