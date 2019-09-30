@@ -37,3 +37,12 @@ void setup() {
 ```
 NEW:
 simple use [Serial.redirect( stderr )](https://github.com/Wiz-IO/framework-azure/blob/0da2c3caccc7a411d3f00a06d921730410eda059/arduino/core/HardwareSerial.h#L52)
+
+HINT: by default stdio is buffered ...
+```c
+// unbuffer
+setvbuf(stderr, NULL, _IONBF, 0);  
+setvbuf(stdout, NULL, _IONBF, 0);  
+  
+printf("test"); // work without \n  
+```
