@@ -24,6 +24,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 **TAP-Windows Adapter V9**
 * [Windows 8 / 10 from OpenVPN](https://openvpn.net/community-downloads/) 
 * [Windows 7](https://github.com/OpenVPN/tap-windows6/files/2037295/Tap-Driver.9.00.00.21.zip)
+* [GitHub](https://github.com/OpenVPN/tap-windows6)
 *
 * Install TAP driver **Run as Administrator**
 * Go to installed folder and **Run as Administrator** file **addtap.bat** ( edit paths if need )
