@@ -25,12 +25,12 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 * [OpenVPN](https://openvpn.net/community-downloads/) Windows 8/10
 * [Windows 8 / 10](https://)
 * [Windows 7](https://github.com/OpenVPN/tap-windows6/files/2037295/Tap-Driver.9.00.00.21.zip)
-
-Open [Windows - Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
-
+*
+* Install TAP driver as Admin
+* Go to installed folder and run **addtap.bat** as admin
+* Open [Windows - Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
+*
 * Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
-* Adapter Properties - Configure - set **Media always on**
-* Adapter Properties - uncheck all without TCP/IPv4
 * TCP/IPv4 Properties - use static IP: **192.168.35.1** Mask: 255.255.255.0
 * Test: ping 192.168.35.1
 
