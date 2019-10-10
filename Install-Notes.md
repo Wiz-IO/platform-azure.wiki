@@ -26,7 +26,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 * [Windows 7](https://github.com/OpenVPN/tap-windows6/files/2037295/Tap-Driver.9.00.00.21.zip)
 *
 * Install TAP driver **Run as Administrator**
-* Go to installed folder and run **addtap.bat** **Run as Administrator**
+* Go to installed folder and **Run as Administrator** file **addtap.bat** ( edit paths if need )
 * Open [Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
 *
 * Select TAP-Windows Adapter V9 and rename to **Asure Sphere**
@@ -36,8 +36,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 [Download AzureSphereDeviceCommunicationService](https://github.com/Wiz-IO/LIB/raw/master/azure/AzureSphereDeviceCommunicationService.zip) 
 * **Azure Sphere Device Communication Service** ( is folder from Microsoft SDK ) 
 * And unpack anywhere
-* Open folder, INSTALL.BAT **Run as Administrator** ( maybe edit your paths )
-* Go to Windows Services and run this service (mode auto)
+* Open folder, INSTALL.BAT **Run as Administrator** ( edit paths if need )
 
 **Sometime Windows Defender(?) remove Service !?!**
 
