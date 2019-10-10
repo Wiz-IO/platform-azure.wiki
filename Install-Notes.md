@@ -25,8 +25,8 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 * [Windows 8 / 10 from OpenVPN](https://openvpn.net/community-downloads/) 
 * [Windows 7](https://github.com/OpenVPN/tap-windows6/files/2037295/Tap-Driver.9.00.00.21.zip)
 *
-* Install TAP driver as Admin
-* Go to installed folder and run **addtap.bat** as admin
+* Install TAP driver **Run as Administrator**
+* Go to installed folder and run **addtap.bat** **Run as Administrator**
 * Open [Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
 *
 * Select TAP-Windows Adapter V9 and rename to **Asure Sphere**
@@ -34,9 +34,9 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 * Test: ping 192.168.35.1
 
 [Download AzureSphereDeviceCommunicationService](https://github.com/Wiz-IO/LIB/raw/master/azure/AzureSphereDeviceCommunicationService.zip) 
-* **Azure Sphere Device Communication Service** ( it is folder from SDK ) 
+* **Azure Sphere Device Communication Service** ( is folder from Microsoft SDK ) 
 * And unpack anywhere
-* Open folder, INSTALL.BAT **Run as Administrator**
+* Open folder, INSTALL.BAT **Run as Administrator** ( maybe edit your paths )
 * Go to Windows Services and run this service (mode auto)
 
 **Sometime Windows Defender(?) remove Service !?!**
