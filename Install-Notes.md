@@ -28,9 +28,9 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 *
 * Install TAP driver as Admin
 * Go to installed folder and run **addtap.bat** as admin
-* Open [Windows - Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
+* Open [Control Panel\Network and Internet\Network Connections](https://docs.microsoft.com/en-us/azure-sphere/media/change-adapter-options.png) Change Adapter settings
 *
-* Select TAP-Windows Adapter V9 and rename to: **Asure Sphere**
+* Select TAP-Windows Adapter V9 and rename to **Asure Sphere**
 * TCP/IPv4 Properties - use static IP: **192.168.35.1** Mask: 255.255.255.0
 * Test: ping 192.168.35.1
 
