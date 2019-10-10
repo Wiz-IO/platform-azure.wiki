@@ -36,7 +36,7 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 [Download AzureSphereDeviceCommunicationService](https://github.com/Wiz-IO/LIB/raw/master/azure/AzureSphereDeviceCommunicationService.zip) 
 * **Azure Sphere Device Communication Service** ( is folder from Microsoft SDK ) 
 * And unpack anywhere ( C:\Program Files (x86)\Microsoft Azure Sphere SDK )
-* Open folder, INSTALL.BAT **Run as Administrator** ( edit paths if need )
+* Open folder and **Run as Administrator** **INSTALL.BAT**  ( edit paths if need )
 
 **Sometime Windows Defender(?) remove Service !?!**
 
