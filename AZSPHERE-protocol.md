@@ -1,5 +1,12 @@
 The **azsphere** is a simple REST-API client over HTTPS[443] ... https://192.168.35.2
 
+The module listen:
+* UART [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface
+* WiFi
+* * prod.deviceauth.sphere.azure.net
+* * preprod.deviceauth.sphere.azure.net
+* * staging.deviceauth.sphere.azure.net
+* * int.deviceauth.sphere.azure.net
 
 **azsphere device show-attached**
 * GET http://192.168.35.2/device/security_state
