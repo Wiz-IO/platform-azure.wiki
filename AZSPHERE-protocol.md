@@ -1,4 +1,4 @@
-The **azsphere.exe** is a simple REST-API client over HTTPS[443] ... https://192.168.35.1/2
+The **azsphere.exe** is a simple REST-API client over HTTPS ... https://192.168.35.1/2
 * Client/Server certificate
 * [Elliptic Curve Private Key](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography)
 
