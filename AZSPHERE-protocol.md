@@ -1,7 +1,9 @@
 The **azsphere** is a simple REST-API client over HTTPS[443] ... https://192.168.35.2
+* Client/Server certificate
+* [Elliptic Curve Private Key](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography)
 
 The module listen:
-* UART [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface
+* UART [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface ( SerialSlipToTunService.exe )
 * WiFi
 * * prod.deviceauth.sphere.azure.net
 * * preprod.deviceauth.sphere.azure.net
