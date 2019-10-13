@@ -14,8 +14,10 @@ The module/server listen:
 * GET http://192.168.35.2/device/security_state
 * {"securityState":"SECURE","generalPublicKey":"22...67","deviceIdentityPublicKey":"E1...3E"}
 
-
 **Get Status**
 * GET https://192.168.35.2/status
 * {"uptime":288} 
 
+**azsphere device sideload delete**
+* DELETE https://192.168.35.2/app/image/GUID
+* {}
