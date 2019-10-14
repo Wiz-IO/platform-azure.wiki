@@ -31,6 +31,7 @@ board_build.copy =  filename.1 filename.2
 **Use SDK**
 ```ini
 board_build.sdk = C:/Program Files (x86)/Microsoft Azure Sphere SDK ; path to folder
+; default is PIO folder
 ```
 
 **Other**
