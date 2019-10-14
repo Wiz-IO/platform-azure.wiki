@@ -3,14 +3,14 @@ The **azsphere.exe** is a simple REST-API client over HTTPS ... https://192.168.
 * [Elliptic Curve Private Key](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography)
 
 The module/server listen:
-* UART [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface ( SerialSlipToTunService.exe )
+* **UART** [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface ( SerialSlipToTunService.exe )
 * * BaudRate = 921600
 * * Parity = None
 * * DataBits = 8
 * * StopBits = One
 * * Handshake = RequestToSend
 
-* WiFi
+* **WiFi**
 * * prod.deviceauth.sphere.azure.net
 * * preprod.deviceauth.sphere.azure.net
 * * staging.deviceauth.sphere.azure.net
