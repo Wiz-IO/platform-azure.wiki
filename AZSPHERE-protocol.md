@@ -4,6 +4,12 @@ The **azsphere.exe** is a simple REST-API client over HTTPS ... https://192.168.
 
 The module/server listen:
 * UART [Slip](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) to [Tun/Tap](https://en.wikipedia.org/wiki/TUN/TAP) interface ( SerialSlipToTunService.exe )
+* * BaudRate = 921600,
+* * Parity = None,
+* * DataBits = 8,
+* * StopBits = One,
+* * Handshake = .RequestToSend
+
 * WiFi
 * * prod.deviceauth.sphere.azure.net
 * * preprod.deviceauth.sphere.azure.net
