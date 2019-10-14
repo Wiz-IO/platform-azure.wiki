@@ -8,7 +8,7 @@ The module/server listen:
 * * Parity = None,
 * * DataBits = 8,
 * * StopBits = One,
-* * Handshake = .RequestToSend
+* * Handshake = RequestToSend
 
 * WiFi
 * * prod.deviceauth.sphere.azure.net
