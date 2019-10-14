@@ -30,7 +30,7 @@ board_build.copy =  filename.1 filename.2
 
 **Use SDK**
 ```ini
-board_build.use_sdk = 0 ; =0 use from PIO, empty key: use installed Microsoft SDK
+board_build.sdk = C:/Program Files (x86)/Microsoft Azure Sphere SDK ; path to Microsoft SDK
 ```
 
 **Other**
