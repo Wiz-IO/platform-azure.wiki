@@ -16,6 +16,8 @@ The module/server listen:
 * * staging.deviceauth.sphere.azure.net
 * * int.deviceauth.sphere.azure.net
 
+# Commands
+
 **azsphere device show-attached**
 * GET http://192.168.35.2/device/security_state
 * {"securityState":"SECURE","generalPublicKey":"22...67","deviceIdentityPublicKey":"E1...3E"}
