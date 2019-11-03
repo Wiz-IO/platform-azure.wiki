@@ -12,12 +12,6 @@ The module/server listen:
 * * StopBits = One
 * * Handshake = RequestToSend
 
-* **WiFi**
-* * prod.deviceauth.sphere.azure.net
-* * preprod.deviceauth.sphere.azure.net
-* * staging.deviceauth.sphere.azure.net
-* * int.deviceauth.sphere.azure.net
-
 # Commands
 
 **azsphere device show-attached**
