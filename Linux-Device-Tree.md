@@ -1,3 +1,7 @@
+[DTSI](https://github.com/Wiz-IO/LIB/blob/master/azure/mt3620.dtsi)
+
+
+_decompiled_
 ```
 /dts-v1/;
 // version:             17
