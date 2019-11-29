@@ -21,6 +21,8 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 ## Azure Sphere Device Communication Service (manually)
 **( _If you have installed SDK skip this_ )**
 
+**If you install SDK 19.10 the uploader will stop work (manualy - work)**
+
 **TAP-Windows Adapter V9**
 * [Windows 8 / 10 from OpenVPN](https://openvpn.net/community-downloads/) 
 * [Windows 7](https://github.com/OpenVPN/tap-windows6/files/2037295/Tap-Driver.9.00.00.21.zip)
