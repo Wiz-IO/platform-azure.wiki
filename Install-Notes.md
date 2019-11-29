@@ -46,3 +46,25 @@ Select this user -> Directory role -> ADD -> **Global administrator**
 [How is is work](https://image.slidesharecdn.com/iotsaturdaypn2019azuresphere-190619081121/95/azure-sphere-23-638.jpg?cb=1560931975)
 
 Test: **azsphere dev show-attached**
+
+## SDK 19.10 workaroud
+
+1. Copy contents of 19.10 SDK folder:     C:\Program Files (x86)\Microsoft Azure Sphere SDK\Tools
+
+   to platformio folder that has azsphere:  C:\Users\XXXXX\.platformio\packages\tool-azure\azsphere
+
+2. Change common.py in .platformio folder: C:\Users\XXXXX\.platformio\platforms\azure\builder\frameworks
+
+   Look for def dev_image_pack(target, source, env):  then modify two lines as follows:
+
+   cmd.append("image")
+
+   Change this to:
+
+   cmd.append("image-package")
+
+   cmd.append("package-application")
+
+   Change this to: 
+
+   cmd.append("pack-application")
