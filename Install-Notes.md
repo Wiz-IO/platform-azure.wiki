@@ -49,22 +49,24 @@ Test: **azsphere dev show-attached**
 
 ## SDK 19.10 workaroud
 
-1. Copy contents of 19.10 SDK folder:     C:\Program Files (x86)\Microsoft Azure Sphere SDK\Tools
+1. Copy contents of 19.10 SDK folder:     
 
-   to platformio folder that has azsphere:  C:\Users\XXXXX\.platformio\packages\tool-azure\azsphere
+C:\Program Files (x86)\Microsoft Azure Sphere SDK\Tools
+
+to platformio folder that has azsphere:  
+
+C:\Users\XXXXX\.platformio\packages\tool-azure\azsphere
 
 2. Change common.py in .platformio folder: C:\Users\XXXXX\.platformio\platforms\azure\builder\frameworks
 
-   Look for def dev_image_pack(target, source, env):  then modify two lines as follows:
+Look for **def dev_image_pack(target, source, env):**  then modify two lines as follows:
 
-   cmd.append("image")
+cmd.append("image") Change this to:
 
-   Change this to:
+**cmd.append("image-package")**
 
-   cmd.append("image-package")
+and
 
-   cmd.append("package-application")
+cmd.append("package-application") Change this to: 
 
-   Change this to: 
-
-   cmd.append("pack-application")
+**cmd.append("pack-application")**
